@@ -140,14 +140,14 @@ jobs:
         fi
 
     - name: Upload build log
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: failure()
       with:
         name: build-log
         path: ${{ github.workspace }}/V2rayNG/build.log
     
     - name: Upload all APKs
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: always()
       with:
         name: apks
